@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root {
+  --midnight-blue: #164329;
+  --white-smoke: #FAFBF8;
+  --white-smoke-2: #F4F7F3;
+  --white-smoke-3: #f2f5f8;
+  --dark-green: #577D44;
+  --brand-green: #6A9454;
+  --lime: #A4C68E;
+  --alice-blue: #DCE4DA;
+  --light-slate-grey: #96a0b5;
+  --slate-grey: #4E6155;
+}
+
+@theme inline {
+  --color-midnight: var(--midnight-blue);
+  --color-brand-green: var(--brand-green);
+  --color-dark-green: var(--dark-green);
+  --color-lime: var(--lime);
+  --color-smoke: var(--white-smoke);
+  --color-alice: var(--alice-blue);
+  --color-slate-light: var(--light-slate-grey);
+  --color-slate-muted: var(--slate-grey);
+  --font-sans: var(--font-space-grotesk), "Space Grotesk", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: var(--midnight-blue);
+  font-family: var(--font-space-grotesk), "Space Grotesk", sans-serif;
+  font-size: 16px;
+  overflow-x: hidden;
+}
+
+/* Brutalist offset button (.btn-six) */
+.btn-six {
+  display: inline-block;
+  padding: 0;
+  border-radius: 2px;
+  background: #164329;
+  border: 1px solid #000000;
+  cursor: pointer;
+}
+
+.btn-six-inner {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: #6A9454;
+  color: #ffffff;
+  font-weight: 700;
+  padding: 1.15rem 2rem;
+  border: 1px solid #000000;
+  border-radius: 2px;
+  transform: translate3d(-4px, -4px, 0);
+  transition: transform 0.3s cubic-bezier(0.7, 0, 0.2, 1), background-color 0.2s ease;
+}
+
+.btn-six:hover .btn-six-inner {
+  transform: translate3d(-8px, -8px, 0);
+  background: #577D44;
+}
